@@ -1,0 +1,128 @@
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.page-title {
+  color: #ecf0f1;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.add-button {
+  padding: 12px 24px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-button:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.table-container {
+  background: #34495e;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.vehicles-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ecf0f1;
+}
+
+.vehicles-table thead tr {
+  border-bottom: 2px solid #2c3e50;
+}
+
+.vehicles-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ecf0f1;
+}
+
+.vehicles-table tbody tr {
+  border-bottom: 1px solid #2c3e50;
+  transition: background 0.2s ease;
+}
+
+.vehicles-table tbody tr:hover {
+  background: #2c3e50;
+}
+
+.vehicles-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.vehicles-table td {
+  padding: 15px;
+  font-size: 15px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #ecf0f1;
+  font-size: 18px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #95a5a6;
+  font-size: 18px;
+}
+
+.error-box {
+  background: #e74c3c;
+  color: #fff;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+
+  .page-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+
+  .table-container {
+    overflow-x: scroll;
+  }
+
+  .vehicles-table {
+    min-width: 600px;
+  }
+}

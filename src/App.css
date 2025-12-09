@@ -1,0 +1,23 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.error-box {
+  background: #e74c3c;
+  color: #fff;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #ecf0f1;
+  font-size: 18px;
+}
